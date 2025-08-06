@@ -1,0 +1,13 @@
+train: ../dataset/train/images
+val: ../dataset/valid/images
+test: ../dataset/test/images
+
+nc: 3
+names: ['fibula', 'fracture', 'tibia']
+
+roboflow:
+  workspace: project1-ybrit
+  project: tibiabone
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/project1-ybrit/tibiabone/dataset/2
